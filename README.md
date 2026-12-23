@@ -1,6 +1,3 @@
-# CCNA-Lab-IPv4-Subnetting-CIDR-Subnet-Masks-and-Subnet-Ranges
-IPv4-Subnetting
-
 # CCNA Lab: IPv4 Subnetting — CIDR, Subnet Masks, and Subnet Ranges
 
 ## Overview
